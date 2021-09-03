@@ -34,6 +34,3 @@ FigureData figureData = new FigureData();
 ```java
 Map<String, String> externalVariables = ExternalVariables.getAllExternalVariables(Hotel.NL);
 ```
-## Will be added in later versions:
-* [figuremapv2.xml](https://images.habbo.com/gordon/PRODUCTION-202108290230-153064481/figuremapv2.xml)
-* [HabboAvatarActions.xml](https://images.habbo.com/gordon/PRODUCTION-202108290230-153064481/HabboAvatarActions.xml)
